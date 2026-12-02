@@ -1,7 +1,3 @@
-# robots.txt — Sriram Inn
-# Update the domain below once your final domain is live.
-
 User-agent: *
 Allow: /
-
-Sitemap: https://sriraminn.com/sitemap.xml
+Sitemap: https://sriraminn.in/sitemap.xml
